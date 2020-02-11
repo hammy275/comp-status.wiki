@@ -5,3 +5,7 @@ Not the most extensive documentation, but some is better than none, I guess?
 `/ping`: {"message": "Pong!"}
 
 `/take_data`: Returns JSON containing status information for all computers
+
+`/get_tokens`: Returns JSON containing all currently registered tokens
+
+`/delete_tokens`: Deletes a token.
