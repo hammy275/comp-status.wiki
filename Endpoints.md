@@ -11,5 +11,4 @@ Not the most extensive documentation, but some is better than none, I guess?
 `/delete_tokens`: Deletes a token.
 
 NOTES:
-* All endpoints perform authentication. If you supply a username and password, you will receive a response containing a token to use for further communication (assuming the username and password is correct), _and the original request will _NOT_ be performed_ .
-* By default, tokens expire after 24 hours. The `central-server` will alert `client`s/`server`s when using an expired token, but will not accept the request. 
+* All endpoints perform and require authentication. See [the Auth Flows page](https://github.com/hammy3502/comp-status/wiki/Auth-Flows-with-central-server) for more information.
