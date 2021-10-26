@@ -11,3 +11,7 @@ NOTE: All requests made should be `application/json`
 1. `client`/`server` sends `central-server` (at any endpoint), a `username`, `password`, and the `auth` key set to "password".
 2. `central-server` responds with a HTTP code 401, and a `message` key of "Unauthorized!"
 
+## Notes about Tokens
+* Perma-tokens are never automatically revoked, and can only be revoked manually (those with the permission `revoke_tokens`). This is the ideal thing to save to disk (such as in a cookie), as it isn't the direct username and password of the user, while it still acts as a permanent method of authentication.
+* Temporary tokens are automatically revoked after 24 hours, at which point they will fail to authenticate with the server.
+
