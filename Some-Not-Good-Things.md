@@ -1,3 +1,3 @@
 * A user can currently generate an unlimited number of tokens, and this is (currently), completely un-customizable.
 * If a user has the permission to revoke tokens, they can revoke the tokens of other users (may be good in some scenarios, but again, this is un-customizable).
-* Assuming the `central-server` is compromised, the database can be taken, removing the simple `sleep(1)` thrown in to prevent brute-forcing a bit. This will leave bcrypt to be the last line of defense.
+* Rate limiting currently does not exist!
