@@ -16,5 +16,7 @@ Not the most extensive documentation, but some is better than none, I guess?
 
 `/api/users/add`: Adds a user
 
+`/api/fts`: Used for first-time setup
+
 NOTES:
 * All endpoints perform and require authentication. See [the Auth Flows page](https://github.com/hammy3502/comp-status/wiki/Auth-Flows-with-central-server) for more information.
