@@ -10,7 +10,6 @@ NOTE: This should be done before the setup of either `server` or `client`
 4. Install [Node.js](https://nodejs.org/en/), enter the `comp-status/client/react-ui` directory, and run `npm install` followed by `npm run build`.
 5. Run `run_server.py` if using a Let's Encrypt certificate or `app.py` if you're not. 
 6. Follow the instructions printed in the console to use the web-based first time setup.
-7. If you want to access resource information outside your LAN, port forward the port configured in step 2.
 
 `server` Setup:
 1. Download the repository using `git clone https://github.com/hammy3502/comp-status` inside the folder where you want to store the server files
