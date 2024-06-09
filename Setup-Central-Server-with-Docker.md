@@ -7,7 +7,6 @@ This page details setting up both a `central-server` and `server` simultaneously
 ## Limitations
 
 Before setting up with Docker, please note the following limitations in comparison to running without Docker:
-- Computers that you are retrieving the status of will not be able to provide CPU temperature information.
 - Computers that you are retrieving the status of will provide invalid data if that computer is using Docker UNLESS the computer is running Linux and the computer is not using Docker Desktop.
 
 ## Setup
